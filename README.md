@@ -80,7 +80,8 @@ ORDER BY Total_Sales DESC;
 ```
 
 ## 📷 Preview
-Add a screenshot of your built report to `dashboard/sample_dashboard.png` and it will render below:
+<img width="1306" height="753" alt="image" src="https://github.com/user-attachments/assets/a9bf0954-a833-4452-ab8b-ea3800f21143" />
+
 
 
 ![Dashboard Preview](dashboard/sample_dashboard.png)
