@@ -84,7 +84,7 @@ ORDER BY Total_Sales DESC;
 
 
 
-![Dashboard Preview](dashboard/sample_dashboard.png)
+![Dashboard Preview](C:\Users\busib\Downloads\Power bi Dashboard)
 
 ## 📝 Notes
 - If Map visuals are disabled in Power BI: **File → Options and settings → Options → Global → Security → Use Map and Filled Map visuals**.
