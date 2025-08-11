@@ -90,5 +90,3 @@ ORDER BY Total_Sales DESC;
 - If Map visuals are disabled in Power BI: **File → Options and settings → Options → Global → Security → Use Map and Filled Map visuals**.
 - Consider Git LFS for storing large `.pbix` files.
 
-## 📄 License
-MIT (or choose your own)
